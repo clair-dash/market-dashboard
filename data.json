@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T21:29:27.770091Z",
+  "timestamp": "2027-01-02T02:10:13.302282Z",
   "demo": false,
   "equity": {
     "rebased": [
@@ -202,156 +202,142 @@
   "fx": {
     "rebased": [
       {
-        "month": "Sep-25",
+        "month": "Oct-25",
         "EUR/CHF": 100.0,
         "USD/CHF": 100.0,
         "GBP/CHF": 100.0,
         "JPY/CHF": 100.0
       },
       {
-        "month": "Oct-25",
-        "EUR/CHF": 99.17,
-        "USD/CHF": 100.55,
-        "GBP/CHF": 98.45,
-        "JPY/CHF": 96.3
-      },
-      {
         "month": "Nov-25",
-        "EUR/CHF": 99.68,
-        "USD/CHF": 100.68,
-        "GBP/CHF": 99.26,
-        "JPY/CHF": 94.44
+        "EUR/CHF": 100.52,
+        "USD/CHF": 100.12,
+        "GBP/CHF": 100.82,
+        "JPY/CHF": 98.08
       },
       {
         "month": "Dec-25",
-        "EUR/CHF": 99.43,
-        "USD/CHF": 99.31,
-        "GBP/CHF": 99.52,
-        "JPY/CHF": 94.44
+        "EUR/CHF": 100.27,
+        "USD/CHF": 98.76,
+        "GBP/CHF": 101.09,
+        "JPY/CHF": 98.08
       },
       {
         "month": "Jan-26",
-        "EUR/CHF": 98.01,
-        "USD/CHF": 96.89,
-        "GBP/CHF": 98.71,
-        "JPY/CHF": 92.59
+        "EUR/CHF": 98.84,
+        "USD/CHF": 96.36,
+        "GBP/CHF": 100.27,
+        "JPY/CHF": 96.15
       },
       {
         "month": "Feb-26",
-        "EUR/CHF": 97.56,
-        "USD/CHF": 96.99,
-        "GBP/CHF": 97.37,
-        "JPY/CHF": 92.59
+        "EUR/CHF": 98.38,
+        "USD/CHF": 96.46,
+        "GBP/CHF": 98.9,
+        "JPY/CHF": 96.15
       },
       {
         "month": "Mar-26",
-        "EUR/CHF": 97.97,
-        "USD/CHF": 100.34,
-        "GBP/CHF": 98.34,
-        "JPY/CHF": 92.59
+        "EUR/CHF": 98.79,
+        "USD/CHF": 99.79,
+        "GBP/CHF": 99.89,
+        "JPY/CHF": 96.15
       },
       {
         "month": "Apr-26",
-        "EUR/CHF": 98.76,
-        "USD/CHF": 99.17,
-        "GBP/CHF": 99.52,
-        "JPY/CHF": 90.74
+        "EUR/CHF": 99.59,
+        "USD/CHF": 98.63,
+        "GBP/CHF": 101.09,
+        "JPY/CHF": 94.23
       },
       {
         "month": "May-26",
-        "EUR/CHF": 97.41,
-        "USD/CHF": 97.96,
-        "GBP/CHF": 98.06,
-        "JPY/CHF": 90.74
+        "EUR/CHF": 98.23,
+        "USD/CHF": 97.42,
+        "GBP/CHF": 99.6,
+        "JPY/CHF": 94.23
       },
       {
         "month": "Jun-26",
-        "EUR/CHF": 98.61,
-        "USD/CHF": 101.3,
-        "GBP/CHF": 99.9,
-        "JPY/CHF": 92.59
+        "EUR/CHF": 99.44,
+        "USD/CHF": 100.75,
+        "GBP/CHF": 101.47,
+        "JPY/CHF": 96.15
       },
       {
         "month": "Jul-26",
-        "EUR/CHF": 99.28,
-        "USD/CHF": 101.08,
-        "GBP/CHF": 101.23,
-        "JPY/CHF": 92.59
+        "EUR/CHF": 100.12,
+        "USD/CHF": 100.52,
+        "GBP/CHF": 102.83,
+        "JPY/CHF": 96.15
       },
       {
         "month": "Aug-26",
-        "EUR/CHF": 100.21,
-        "USD/CHF": 101.46,
-        "GBP/CHF": 102.22,
-        "JPY/CHF": 94.44
+        "EUR/CHF": 101.06,
+        "USD/CHF": 100.9,
+        "GBP/CHF": 103.83,
+        "JPY/CHF": 98.08
       },
       {
         "month": "Sep-26",
-        "EUR/CHF": 101.13,
-        "USD/CHF": 104.64,
-        "GBP/CHF": 103.02,
-        "JPY/CHF": 98.15
+        "EUR/CHF": 101.98,
+        "USD/CHF": 104.07,
+        "GBP/CHF": 104.64,
+        "JPY/CHF": 101.92
       },
       {
         "month": "Oct-26",
-        "EUR/CHF": 99.08,
-        "USD/CHF": 103.32,
-        "GBP/CHF": 103.0,
-        "JPY/CHF": 96.3
+        "EUR/CHF": 99.91,
+        "USD/CHF": 102.76,
+        "GBP/CHF": 104.62,
+        "JPY/CHF": 100.0
       },
       {
         "month": "Nov-26",
-        "EUR/CHF": 97.78,
-        "USD/CHF": 104.94,
-        "GBP/CHF": 102.26,
-        "JPY/CHF": 96.3
+        "EUR/CHF": 98.6,
+        "USD/CHF": 104.37,
+        "GBP/CHF": 103.87,
+        "JPY/CHF": 100.0
       },
       {
         "month": "Dec-26",
-        "EUR/CHF": 98.43,
-        "USD/CHF": 108.99,
-        "GBP/CHF": 103.02,
-        "JPY/CHF": 98.15
-      },
-      {
-        "month": "Jan-27",
-        "EUR/CHF": 98.5,
-        "USD/CHF": 109.67,
-        "GBP/CHF": 103.51,
-        "JPY/CHF": 100.0
+        "EUR/CHF": 99.26,
+        "USD/CHF": 108.4,
+        "GBP/CHF": 104.64,
+        "JPY/CHF": 101.92
       }
     ],
     "current": {
       "EUR/CHF": {
-        "price": 0.9214,
-        "w1": -0.24,
-        "m1": 0.19,
-        "ytd": -0.0,
-        "y1": -0.95,
+        "price": 0.9207,
+        "w1": -0.53,
+        "m1": 0.54,
+        "ytd": null,
+        "y1": -1.18,
         "pe": null
       },
       "USD/CHF": {
-        "price": 0.8743,
-        "w1": 1.03,
-        "m1": 3.22,
-        "ytd": -0.0,
-        "y1": 9.65,
+        "price": 0.8689,
+        "w1": 0.47,
+        "m1": 3.26,
+        "ytd": null,
+        "y1": 8.41,
         "pe": null
       },
       "GBP/CHF": {
-        "price": 1.1089,
-        "w1": 0.51,
-        "m1": 0.59,
-        "ytd": 0.0,
-        "y1": 3.29,
+        "price": 1.1036,
+        "w1": -0.26,
+        "m1": 0.58,
+        "ytd": null,
+        "y1": 2.8,
         "pe": null
       },
       "JPY/CHF": {
-        "price": 0.0054,
-        "w1": 0.97,
-        "m1": 2.47,
-        "ytd": 0.6,
-        "y1": 6.99,
+        "price": 0.0053,
+        "w1": -0.95,
+        "m1": 0.55,
+        "ytd": null,
+        "y1": 4.58,
         "pe": null
       }
     }
@@ -390,19 +376,19 @@
       "pe": null
     },
     "Bitcoin": {
-      "price": 47847.3984,
-      "w1": -2.82,
-      "m1": 1.95,
-      "ytd": -0.0,
-      "y1": -38.23,
+      "price": 47240.9688,
+      "w1": -4.05,
+      "m1": 0.66,
+      "ytd": 0.0,
+      "y1": -39.01,
       "pe": null
     },
     "Ethereum": {
-      "price": 1568.5,
-      "w1": -0.57,
-      "m1": 8.27,
+      "price": 1547.71,
+      "w1": -1.89,
+      "m1": 6.84,
       "ytd": 0.0,
-      "y1": -32.27,
+      "y1": -33.16,
       "pe": null
     }
   },
@@ -500,7 +486,7 @@
     "yields_spreads": {
       "US 10Y": {
         "current": "5.06%",
-        "d2w": "+8 bp",
+        "d2w": "+4 bp",
         "dytd": "+0 bp"
       },
       "German Bund 10Y": {
@@ -515,7 +501,7 @@
       },
       "US IG OAS": {
         "current": "1 bp",
-        "d2w": "-0 bp",
+        "d2w": "+0 bp",
         "dytd": "+0 bp"
       },
       "US HY OAS": {
